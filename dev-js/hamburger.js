@@ -1,9 +1,9 @@
 var main={
     hamburger: `
     <style>
-    .ham { position: fixed; right: 20px; top: 20px; cursor: pointer; user-select: none; top: 20px; transition: transform 0.5s ease-in-out; z-index: 100; font-weight: bold; font-size: 20px; }
+    .ham { position: fixed; right: 20px; top: 20px; cursor: pointer; user-select: none; top: 20px; transition: transform 0.3s ease-in-out; z-index: 100; font-weight: bold; font-size: 20px; }
     .showham.ham { transform: rotate(-90deg); }
-    .menu { position: fixed; width: 100%; left: -100%; top: 0; height: 100%; overflow-y: scroll; background: rgba(0,0,0,0.7); color: #fff; transition: left 0.5s ease-in-out; z-index: 10; }
+    .menu { position: fixed; width: 100%; left: -100%; top: 0; height: 100%; overflow-y: scroll; background: rgba(0,0,0,0.7); color: #fff; transition: left 0.3s ease-in-out; z-index: 10; }
     .menu.active { left: 0; }
     #hambutton { color: ${hamburgercolor}; }
     </style>
